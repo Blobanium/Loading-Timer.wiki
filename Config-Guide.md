@@ -1,4 +1,6 @@
-# Loading Timer Configuration Guide (This is a WIP)
+# Loading Timer Configuration Guide
+
+This is still in WIP, this is still not yet complete.
 
 ## Insane Precision
 
