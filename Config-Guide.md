@@ -12,4 +12,4 @@ Setting this value to `true` will take precision to a whole new level. It does t
 
 First Appeared 1.3-Beta2
 
-Logs Fatal errors instead of throwing an exception if set to `true`
+Logs Fatal errors instead of throwing an exception if set to `true`. This is a experimental feature, leave this set to `false` unless you know what your doing.
