@@ -8,11 +8,15 @@ First Appeared 1.2-Beta1
 
 Setting this value to `true` will take precision to a whole new level. It does this by using `System.nanoTime` instead of using `System.currentTimeMillis` in where currentTimeMillis's precision is in its miliseconds while nanoTime's precision is usually in its nanoseconds (to those who don't know ). Some people like it, some people dont.
 
+
+
 ## No Exception
 
 First Appeared 1.3-Beta2
 
 Logs Fatal errors instead of throwing an exception if set to `true`. This only applies to this mod only in order to avoid any confusion. This is a experimental feature, leave this set to `false` unless you know what your doing.
+
+
 
 ## World Loading Timer
 
