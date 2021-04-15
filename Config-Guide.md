@@ -13,3 +13,9 @@ Setting this value to `true` will take precision to a whole new level. It does t
 First Appeared 1.3-Beta2
 
 Logs Fatal errors instead of throwing an exception if set to `true`. This only applies to this mod only in order to avoid any confusion. This is a experimental feature, leave this set to `false` unless you know what your doing.
+
+## World Loading Timer
+
+First Appeared 1.3.1
+
+Setting this to `true` tells you how long it takes to load into/generate a world (Works for Single Player Only)
