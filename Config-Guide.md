@@ -23,3 +23,19 @@ Logs Fatal errors instead of throwing an exception if set to `true`. This only a
 First Appeared 1.3.1
 
 Setting this to `true` tells you how long it takes to load into/generate a world (Works for Single Player Only)
+
+
+
+## Show Resource Load Percent
+
+First Appeared 1.3.2
+
+Setting this value to `true` will print what percent its at in the logs, just like how it shows the progress of world loading in single player.
+
+
+
+## Resource Loading Notification 
+
+First Appeared 1.3.2
+
+Setting this value to `true` will enable the toast notification for how long it took to load/reload in resource packs.
