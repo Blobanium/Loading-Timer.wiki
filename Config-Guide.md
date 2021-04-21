@@ -39,3 +39,11 @@ Setting this value to `true` will print what percent its at in the logs, just li
 First Appeared 1.3.2
 
 Setting this value to `true` will enable the toast notification for how long it took to load/reload in resource packs. In order to minimize toast spam, this toast is not shown at startup (This can be overridden by setting `resource_loading_notif_override` to `true`).
+
+
+
+## Raw Loading Toast
+
+First Appeared 1.3.3
+
+Setting this value to `true` will show the "raw" loading time on the toast at startup, instead of the "total" loading time it usually shows.
